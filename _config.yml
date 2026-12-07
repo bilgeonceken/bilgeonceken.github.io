@@ -1,0 +1,7 @@
+# Keep the old résumé sources in Git, outside the published Pages site.
+exclude:
+  - 2017OldResume.pdf
+  - 2018SoftwareResume.pdf
+  - 2019Resume.pdf
+  - 2019Resume2Page.pdf
+  - pdfSource.html
